@@ -1,26 +1,25 @@
 # 📱 Flutter Feed App
 
-## 🚀 Overview
-
-A clean and modular Flutter application that displays a feed of posts with like functionality. Built using proper folder structure and reusable components.
-
----
-
-## ✨ Features
-
-- 📄 Feed screen with list of posts
-- ❤️ Like / Unlike functionality
-- ⏳ Loading indicator (async data)
-- 🧱 Clean architecture (models, providers, widgets)
-- 🎨 Simple and modern UI design
+A clean and simple **Feed UI Application** built using Flutter.
+This project demonstrates modular architecture, UI design, and basic data handling.
 
 ---
 
-## 🏗️ Tech Stack
+## 🚀 Features
 
-- Flutter (Dart)
-- Stateful Widgets
-- Async Programming
+- 📰 Feed-style UI
+- 🧩 Modular folder structure (models, providers, widgets, screens)
+- 🎯 Clean and readable code
+- ⚡ Fast performance
+- 📦 Ready for backend integration (Supabase / API)
+
+---
+
+## 🛠 Tech Stack
+
+- Flutter
+- Dart
+- Material UI
 
 ---
 
@@ -29,24 +28,28 @@ A clean and modular Flutter application that displays a feed of posts with like 
 ```
 lib/
  └── features/feed/
-      ├── models/
-      ├── providers/
-      ├── screens/
-      └── widgets/
+     ├── models/
+     │   └── post_model.dart
+     ├── providers/
+     │   └── feed_provider.dart
+     ├── screens/
+     │   └── feed_screen.dart
+     ├── widgets/
+     │   └── post_card.dart
+     └── main.dart
 ```
 
 ---
 
 ## 📸 Output
 
-![App Output](assets/images/output.png)
+![App Screenshot](assets/images/output.png)
 
 ---
 
-## ▶️ Run the App
+## ▶️ Run Locally
 
 ```bash
-flutter clean
 flutter pub get
 flutter run
 ```
@@ -55,22 +58,28 @@ flutter run
 
 ## 📌 Key Learnings
 
-- State management using StatefulWidget
-- Widget composition and reuse
-- Async data handling
-- Flutter UI building
+- Flutter project structuring
+- UI building with widgets
+- Separation of concerns
+- Reusable components
 
 ---
 
-## 📈 Future Improvements
+## 🔮 Future Improvements
 
-- API integration
-- Image loading from network
-- Dark mode support
-- Navigation to detail screen
+- API / Supabase integration
+- Like & comment functionality
+- Authentication system
+- State management (Provider / Riverpod)
 
 ---
 
 ## 👨‍💻 Author
 
 Darshan S
+
+---
+
+## ⭐ If you like this project
+
+Give it a ⭐ on GitHub!
